@@ -1,0 +1,11 @@
+{
+    "cmake.sourceDirectory": "C:/Users/manoj/OneDrive/Videos/music_app/musicss_app/linux",
+    "java.jdt.ls.vmargs": "-XX:+UseParallelGC -XX:GCTimeRatio=4 -XX:AdaptiveSizePolicyWeight=90 -Dsun.zip.disableMemoryMapping=true -Xmx2G -Xms100m -Xlog:disable",
+    "editor.tokenColorCustomizations": {
+        "comments": "",
+        "textMateRules": []
+    },
+    "cSpell.words": [
+        "allprojects"
+    ]
+}
